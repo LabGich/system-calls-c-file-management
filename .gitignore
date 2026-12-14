@@ -1,0 +1,15 @@
+
+# Compiled executable
+filemanager
+filemanager.exe
+
+# Object files
+*.o
+
+# Temporary files
+*.tmp
+*.swp
+*~
+
+# Debug files
+*.out
